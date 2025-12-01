@@ -71,7 +71,6 @@ def clicker(order, mpos):
 
 
 def main():
-    global count
     file = os.path.dirname(os.path.realpath(__file__))
     file += "\input1.txt"
 
